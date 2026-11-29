@@ -10,6 +10,17 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_ENTRIES: ChangelogRelease[] = [
   {
+    version: "0.5.1",
+    date: "2026-11-29",
+    kind: "fix",
+    title: "視点移動中の星・天の川減光撤廃 / アンドロメダ銀河（M31）画像向き・銀河PA修正",
+    items: [
+      "視点移動中の減光・間引き（Canvas 2D の星サイズ縮小、天の川パフ間引き、HiPS 解像度低下）を撤廃し、移動中も静止時と同じ明るさ・密度で表示するようにしました",
+      "アンドロメダ銀河（M31）実写スプライトの向き・核中心合わせ・全体収まり補正（+209°回転・contain描画）を適用し、M32・M110・銀河長軸を実天球向きに一致させました",
+      "WebGL / Canvas 2D の銀河楕円シンボルの位置角（PA）符号を天文学基準（北から東へ反時計回り）に修正しました",
+    ],
+  },
+  {
     version: "0.5.0",
     date: "2026-11-28",
     kind: "feature",
